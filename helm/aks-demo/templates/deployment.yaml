@@ -28,7 +28,7 @@ spec:
             - name: APP_URL
               value: "https://staging.systematicdefence.tech"
             - name: APP_KEY
-              value: "base64:478K0qK1qGe62Tn9D1aB30xPcGGYZfhTS99Xr2TRNyU="
+              value: "base64:478K0qK1qGe62Tn9D1aB30xPcGGYZfhTS99Xr2******"
 
             # --- Database (Azure MySQL Flexible Server) ---
             - name: DB_CONNECTION
@@ -42,7 +42,7 @@ spec:
             - name: DB_USERNAME
               value: "laravel"
             - name: DB_PASSWORD
-              value: "Tuesd@y99"
+              value: "****"
             - name: MYSQL_ATTR_SSL_CA
               value: "/etc/ssl/certs/ca-certificates.crt"
             - name: DB_SSL
@@ -71,7 +71,7 @@ spec:
             - name: MAIL_USERNAME
               value: "no-reply@systematicdefence.tech"
             - name: MAIL_PASSWORD
-              value: "Lord-r@m-god"
+              value: "*****"
             - name: MAIL_ENCRYPTION
               value: "ssl"
             - name: MAIL_FROM_ADDRESS
@@ -85,12 +85,12 @@ spec:
 
             # --- Recaptcha ---
             - name: RECAPTCHA_SITE_KEY
-              value: "6Lcn79QsAAAAAEyY__XtQYcfS0aCbMTCwUq3xA-c"
+              value: "6Lcn79QsAAAAAEyY__XtQYcfS0aCbMTCwU******"
             - name: RECAPTCHA_SECRET_KEY
-              value: "6Lcn79QsAAAAAF2GiOqA24Z4Jtb9LAyPP1KPW4bQ"
+              value: "6Lcn79QsAAAAAF2GiOqA24Z4Jtb9LAyPP1******"
 
             # --- PayPal ---
             - name: PAYPAL_CLIENT_ID
-              value: "AciipUlUZTwGqzmRw_07aJ15vL2-k41XuU48TgwfAkjjRvXk836cTbnlL4G6BuVfAlN0XJGobXglXnFD"
+              value: "AciipUlUZTwGqzmRw_07aJ15vL2-k41XuU48TgwfAkjjRvXk836cTbnlL4G6BuVfAlN0XJGobX******"
             - name: PAYPAL_SECRET
-              value: "EFmk3x_FfcWlJVrtpVcJazFL1ogqmChN7dos0FRjGaHCI9vIeFDC7p5bLK-bx5vpD_4eE4DLQRrKXhs7"
+              value: "EFmk3x_FfcWlJVrtpVcJazFL1ogqmChN7dos0FRjGaHCI9vIeFDC7p5bLK-bx5vpD_4eE4DLQR******"

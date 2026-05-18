@@ -19,5 +19,7 @@ Please navigate to url in chrome browser to see outcome:
 
 - https://staging.systematicdefence.tech
 
+Note: It uses a paypal sandbox instance, i.e. paypal cannot be logged into via real user to make payment.
+
 ![Azure Kubernetes Cluster Screenshot](./images/azure-kubernetes-app.jpeg)
 
