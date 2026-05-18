@@ -8,6 +8,14 @@ See Section 7.0 Version, Version 1.0. <More coming>
 
 ### 2.1 Change Log
 
+```txt
+| ID | Date        | Author   | Description                     |
+|----|-------------|----------|---------------------------------|
+| 0.1| 16 May 2026 | Sarna, J.| First Draft                     |
+| 1.0| 19 May 2026 | Sarna, J.| Published                       |
+| 1.1| 19 May 2026 | Sarna, J.| Added Ansible- See Version 1.02 |
+```
+
 ### 2.2 Related Documents
 
 ### 2.3 Table of Contents
@@ -51,6 +59,8 @@ Release to Production of Medium to High Complexity Application, running on Azure
 
 - Entity Service for CRUD operations
 
+- Uses <b>Ansible</b> script to setup vm/s
+
 - Its Azure MySQL flexible Database setup with Azure Private DNS is accessed by this Azure Kubernetes hosted application via Private Endpoint - highly secure internal connection
 
 - uses self signed https certificate on frontend
@@ -65,4 +75,7 @@ Note: It uses a paypal sandbox instance, i.e. paypal cannot be logged into via r
 
 #### Version 1.01
 19 May 2026 09:35 AM: Added license, and target application and instructions on setup sections in Readme.md
+
+#### Version 1.02
+19 May 2026 10:22 AM: Added ansible-script.yml
 
