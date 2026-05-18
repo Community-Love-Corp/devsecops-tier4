@@ -13,5 +13,11 @@ Release to Production of Medium to High Complexity Application, running on Azure
 
 - Its Azure MySQL flexible Database setup with Azure Private DNS is accessed by this Azure Kubernetes hosted application via Private Endpoint - highly secure internal connection
 
-![Azure Kubernetes Cluster Screenshot](./images/azure-kubernetes-app.jpg)
+- uses self signed https certificate on frontend
+
+Please navigate to url in chrome browser to see outcome:
+
+- https://staging.systematicdefence.tech
+
+![Azure Kubernetes Cluster Screenshot](./images/azure-kubernetes-app.jpeg)
 
