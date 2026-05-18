@@ -1,5 +1,45 @@
-# Versions
-##Version 1.0
+# Deploy a Complex app Azure Kubernetes
+
+## 1.0 SUMMARY
+
+See Section 7.0 Version, Version 1.0. <More coming>
+
+## 2.0 Administration
+
+### 2.1 Change Log
+
+### 2.2 Related Documents
+
+### 2.3 Table of Contents
+
+### 2.4 Table of Figures
+
+
+## 2.0 Introduction
+
+### 2.1 Objectives
+
+### 2.1 Background
+
+
+### 2.3 Preparation
+
+a. TARGET Application: 
+
+Identify an application to use as target application. I used attached target.7z- It is a laravel application.
+
+## 3.0 How to setup and use code
+
+<coming>
+
+## 4.0 Conclusion
+
+
+## 6.0 References
+
+
+## 7.0 Versions
+###Version 1.0
 16 May 2026:
 Release to Production of Medium to High Complexity Application, running on Azure Kubernetes service, with functionalities that include:
 
@@ -22,4 +62,7 @@ Please navigate to url in chrome browser to see outcome:
 Note: It uses a paypal sandbox instance, i.e. paypal cannot be logged into via real user to make payment.
 
 ![Azure Kubernetes Cluster Screenshot](./images/azure-kubernetes-app.jpeg)
+
+#### Version 1.01
+19 May 2026 09:35 AM: Added license, and target application and instructions on setup sections in Readme.md
 
