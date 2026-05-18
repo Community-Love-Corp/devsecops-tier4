@@ -1,0 +1,45 @@
+Final Setup Steps
+Stop XAMPP Services: Before starting Sail, ensure that the Apache and MySQL services in your XAMPP Control Panel are stopped. Sail will run its own MySQL and web server containers, and leaving XAMPP running will cause port conflicts (both usually try to use port 80 or 3306).
+Ensure WSL 2 is Enabled: On Windows 11, Docker Desktop works best with the WSL 2 (Windows Subsystem for Linux) backend. Verify this is enabled in your Docker Desktop settings under General and Resources > WSL Integration.
+Start Your Containers: Open your terminal (PowerShell, Command Prompt, or a WSL terminal like Ubuntu) in your project root and run:
+```bash
+docker-desktop: cd /mnt/host/c/users/moose/git/blog-systematicdefence-tech/vendor/bin# sail up
+```
+Error received 'env: can't execute 'bash': No such file or directory'. 
+
+Hence, installed Bash (Alpine-based environments): If your current environment uses Alpine Linux, you must manually add bash.
+
+```bash
+apk update && apk add bash
+```
+
+Use the Standard Shell Alias: The official Laravel Sail documentation recommends using a shell alias that uses sh instead of relying on a pre-existing bash binary in every context. Add this to your ~/.bashrc or ~/.zshrc:
+
+```bash
+alias sail='sh $([ -f sail ] && echo sail || echo vendor/bin/sail)'
+```
+
+Use ./vendor/bin/sail up -d if you want to run the containers in the background. 
+
+YouTube
+·Dani Krossing
+ +4
+Service-Specific Details
+Because you chose those specific services, Sail has automatically generated a docker-compose.yml file with the following configurations: 
+MySQL: Accessible at localhost:3306 from your host.
+Redis: Used for your cache and session drivers.
+Meilisearch: Your search engine dashboard will be available at http://localhost:7700.
+Mailpit: You can view outgoing local emails by visiting http://localhost:8025.
+Selenium: Used for running automated browser tests via Laravel Dusk. 
+
+Laravel
+ +2
+Working with Sail
+Once Sail is running, you should use the sail command instead of your local php or composer commands to ensure they run inside the Docker environment: 
+Migrate Database: sail artisan migrate
+Install Packages: sail composer install
+Run Tests: sail test 
+
+docs.golaravel.com
+ +2
+Tip: To avoid typing the full path every time, you can create a bash alias by running alias sail='bash vendor/bin/sail' in your terminal. 

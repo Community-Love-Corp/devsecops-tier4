@@ -1,0 +1,96 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: aks-demo
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: aks-demo
+  template:
+    metadata:
+      labels:
+        app: aks-demo
+    spec:
+      containers:
+        - name: aks-demo
+          image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
+          ports:
+            - containerPort: 80
+          env:
+            # --- Core Laravel ---
+            - name: APP_NAME
+              value: "ARRJ Harmony New Zealand"
+            - name: APP_ENV
+              value: "production"
+            - name: APP_DEBUG
+              value: "false"
+            - name: APP_URL
+              value: "https://staging.systematicdefence.tech"
+            - name: APP_KEY
+              value: "base64:478K0qK1qGe62Tn9D1aB30xPcGGYZfhTS99Xr2TRNyU="
+
+            # --- Database (Azure MySQL Flexible Server) ---
+            - name: DB_CONNECTION
+              value: "mysql"
+            - name: DB_HOST
+              value: "myblogdb.mysql.database.azure.com"
+            - name: DB_PORT
+              value: "3306"
+            - name: DB_DATABASE
+              value: "blog_systematicdefence_tech"
+            - name: DB_USERNAME
+              value: "laravel"
+            - name: DB_PASSWORD
+              value: "Tuesd@y99"
+            - name: MYSQL_ATTR_SSL_CA
+              value: "/etc/ssl/certs/ca-certificates.crt"
+            - name: DB_SSL
+              value: "true"
+            - name: DB_SSL_MODE
+              value: "require"
+
+
+            # --- Sessions / Cache / Queue ---
+            - name: SESSION_DRIVER
+              value: "database"
+            - name: SESSION_LIFETIME
+              value: "120"
+            - name: QUEUE_CONNECTION
+              value: "database"
+            - name: CACHE_STORE
+              value: "database"
+
+            # --- SMTP Email (your real production mail server) ---
+            - name: MAIL_MAILER
+              value: "smtp"
+            - name: MAIL_HOST
+              value: "mail.systematicdefence.tech"
+            - name: MAIL_PORT
+              value: "465"
+            - name: MAIL_USERNAME
+              value: "no-reply@systematicdefence.tech"
+            - name: MAIL_PASSWORD
+              value: "Lord-r@m-god"
+            - name: MAIL_ENCRYPTION
+              value: "ssl"
+            - name: MAIL_FROM_ADDRESS
+              value: "no-reply@systematicdefence.tech"
+            - name: MAIL_FROM_NAME
+              value: "ARRJ Harmony New Zealand"
+
+            # --- Breeze / Vite ---
+            - name: VITE_APP_NAME
+              value: "ARRJ Harmony New Zealand"
+
+            # --- Recaptcha ---
+            - name: RECAPTCHA_SITE_KEY
+              value: "6Lcn79QsAAAAAEyY__XtQYcfS0aCbMTCwUq3xA-c"
+            - name: RECAPTCHA_SECRET_KEY
+              value: "6Lcn79QsAAAAAF2GiOqA24Z4Jtb9LAyPP1KPW4bQ"
+
+            # --- PayPal ---
+            - name: PAYPAL_CLIENT_ID
+              value: "AciipUlUZTwGqzmRw_07aJ15vL2-k41XuU48TgwfAkjjRvXk836cTbnlL4G6BuVfAlN0XJGobXglXnFD"
+            - name: PAYPAL_SECRET
+              value: "EFmk3x_FfcWlJVrtpVcJazFL1ogqmChN7dos0FRjGaHCI9vIeFDC7p5bLK-bx5vpD_4eE4DLQRrKXhs7"

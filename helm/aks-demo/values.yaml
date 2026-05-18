@@ -1,0 +1,13 @@
+image:
+  repository: acrtier4jfgwskwjhy4cu.azurecr.io/aks-demo
+  tag: latest
+  pullPolicy: Always
+
+service:
+  port: 80
+
+ingress:
+  enabled: true
+  className: nginx
+  host: staging.systematicdefence.tech
+  tlsSecretName: staging-tls
